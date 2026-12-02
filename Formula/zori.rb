@@ -1,7 +1,6 @@
 class Zori < Formula
   desc "Run local CLI coding agents in parallel with YAML flows"
   homepage "https://github.com/metravod/zori"
-  version "0.5.0"
   license "MIT"
 
   on_macos do

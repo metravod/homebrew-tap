@@ -11,12 +11,10 @@ if not re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag) or release["draft"] or rele
     raise SystemExit("Expected a stable Zori release tag")
 
 assets = {asset["name"]: asset for asset in release["assets"]}
-version = tag[1:]
 lines = [
     "class Zori < Formula",
     '  desc "Run local CLI coding agents in parallel with YAML flows"',
     f'  homepage "https://github.com/{repo}"',
-    f'  version "{version}"',
     '  license "MIT"',
 ]
 for system, suffix in [("macos", "apple-darwin"), ("linux", "unknown-linux-gnu")]:
