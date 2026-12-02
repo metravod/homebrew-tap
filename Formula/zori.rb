@@ -1,28 +1,28 @@
 class Zori < Formula
   desc "Run local CLI coding agents in parallel with YAML flows"
   homepage "https://github.com/metravod/zori"
-  version "0.4.5"
+  version "0.4.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/metravod/zori/releases/download/v0.4.5/zori-v0.4.5-aarch64-apple-darwin.tar.gz"
-      sha256 "9ddf74eb0518e190591ee1303d94ce1139ca4ac92965dfbf142e35096620dbc3"
+      url "https://github.com/metravod/zori/releases/download/v0.4.6/zori-v0.4.6-aarch64-apple-darwin.tar.gz"
+      sha256 "834ef5962764955a58a2c9caa46c51ff94b7d9a9d2f247e2409a49b2df3ad1ca"
     end
     on_intel do
-      url "https://github.com/metravod/zori/releases/download/v0.4.5/zori-v0.4.5-x86_64-apple-darwin.tar.gz"
-      sha256 "2bafd2e1349f20dbbfbf2acd61aebb8b0d92aedf018eaebe85a5e79b7e999f10"
+      url "https://github.com/metravod/zori/releases/download/v0.4.6/zori-v0.4.6-x86_64-apple-darwin.tar.gz"
+      sha256 "c436e2115edb5cdecbe2f27248f49cd06e0a80f8e4670878543322a8d4aec353"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/metravod/zori/releases/download/v0.4.5/zori-v0.4.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cd5ca7d3181278e383e3647e2e2d103ab365575ce82c4bfecbe321ddb52973d6"
+      url "https://github.com/metravod/zori/releases/download/v0.4.6/zori-v0.4.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e03963bfa6cf7d91309ce82b719acd224036c146960004ab9204f5cc1d88045e"
     end
     on_intel do
-      url "https://github.com/metravod/zori/releases/download/v0.4.5/zori-v0.4.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3746a258303aca73a5175fe5b03c53c7f3c648bd191ba611577433015d823c02"
+      url "https://github.com/metravod/zori/releases/download/v0.4.6/zori-v0.4.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0f6e0366431439aceb9d555b58ed10aa180f4ce36fc66bd849a79f08e362ab17"
     end
   end
 
