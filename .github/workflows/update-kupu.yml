@@ -1,0 +1,28 @@
+name: Update Kupu
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency: update-kupu-formula
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update formula from published archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/update-kupu.py
+          ruby -c Formula/kupu.rb
+          git add Formula/kupu.rb
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update Kupu to the latest stable release'
+          git push origin HEAD:main
