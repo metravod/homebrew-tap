@@ -5,23 +5,23 @@ class Zori < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/metravod/zori/releases/download/v0.6.2/zori-v0.6.2-aarch64-apple-darwin.tar.gz"
-      sha256 "dd8ae586d0da6371b030a7f4ed5ce52278bbbd08cbcee61c5c715ecef4033315"
+      url "https://github.com/metravod/zori/releases/download/v0.6.3/zori-v0.6.3-aarch64-apple-darwin.tar.gz"
+      sha256 "25a2be5e76cb663b8a92bd579cd52bccf455f9677b41d240386593d78448af45"
     end
     on_intel do
-      url "https://github.com/metravod/zori/releases/download/v0.6.2/zori-v0.6.2-x86_64-apple-darwin.tar.gz"
-      sha256 "a549940d08c77ad8edf8dc5ef1fcb2a3efe6d06f26086e52dc7bb0068c153f7c"
+      url "https://github.com/metravod/zori/releases/download/v0.6.3/zori-v0.6.3-x86_64-apple-darwin.tar.gz"
+      sha256 "927ca980686892e0f3f5ed77815522643b4027c5c5162a61a94552ce781ec717"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/metravod/zori/releases/download/v0.6.2/zori-v0.6.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9592a7c2c199f5555b187855cdc560eb90ec77c830f3956e2352fdb2305b9f3a"
+      url "https://github.com/metravod/zori/releases/download/v0.6.3/zori-v0.6.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4068d61dac4dbcfe4bbcabae793237336d7d375dc16814cbf539b1b78986ea69"
     end
     on_intel do
-      url "https://github.com/metravod/zori/releases/download/v0.6.2/zori-v0.6.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b113e047bc6b60d58fa1bb04e6f13a3d93c00055a579afcf7824bc0ed3fccf29"
+      url "https://github.com/metravod/zori/releases/download/v0.6.3/zori-v0.6.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0de62f2d4b6a3704cbe06a1d0c5a027cb8fed825d570648d827484c6c238a414"
     end
   end
 
